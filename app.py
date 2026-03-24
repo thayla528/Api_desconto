@@ -72,7 +72,7 @@ def desconto():
         valor_original = float(dados_entrada.get("valor_total", 0))
         # Ajustado para aceitar boolean ou string "true"
         primeira_compra = dados_entrada.get("primeira_compra", False)
-
+        #  isinstance verifica se um objeto pertence a um tipo de dado específico
         if isinstance(primeira_compra, str):
             primeira_compra = primeira_compra.lower() == "true"
 
